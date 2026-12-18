@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d0c0b">
+<!-- Демо-версія для показу студії: не індексувати в пошуку. Прибрати після запуску на домені студії. -->
+<meta name="robots" content="noindex, nofollow">
+<title>JM Make-up Studio — школа макіяжу та студія Юлії Микитчук у Києві</title>
+<meta name="description" content="Студія макіяжу Юлії Микитчук у центрі Києва. Курс «Макіяж для себе» — міні-група 8000 грн або індивідуально. Макіяж та зачіски у студії й на виїзд. вул. Бориса Грінченка, 4.">
+<meta property="og:title" content="JM Make-up Studio — MAKE UP SCHOOL · KYIV">
+<meta property="og:description" content="Навчання макіяжу, макіяж та зачіски у студії й на виїзд. Київ, Майдан Незалежності.">
+<meta property="og:image" content="img/w04.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230d0c0b'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='28' fill='%23c49a7e'%3EJM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0c0b;
+  --bg-2:#131110;
+  --bg-3:#1a1715;
+  --card:#171413;
+  --text:#e8e0d9;
+  --text-2:#b3a89f;
+  --muted:#857a72;
+  --copper:#c49a7e;
+  --copper-2:#dcbfa9;
+  --copper-dim:rgba(196,154,126,.14);
+  --line:rgba(196,154,126,.24);
+  --line-2:rgba(232,224,217,.08);
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Manrope",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  --label:"Oswald","Arial Narrow",sans-serif;
+  --wrap:1200px;
+  --head-h:78px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);font-weight:400;color:var(--text);background:var(--bg);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-variant-numeric:lining-nums}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer;color:inherit}
+::selection{background:var(--copper);color:var(--bg)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+
+/* type */
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-family:var(--label);text-transform:uppercase;letter-spacing:.32em;font-size:12.5px;font-weight:400;color:var(--copper)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--copper);opacity:.7}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:.01em}
+h1,h2{text-transform:uppercase;font-weight:400}
+h2{font-size:clamp(34px,4.6vw,58px)}
+h1 em,h2 em{font-style:normal;color:var(--copper)}
+.lead{font-size:17.5px;color:var(--text-2);max-width:600px;font-weight:300}
+section{padding:120px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:56px;flex-wrap:wrap}
+.sec-head h2{margin-top:18px}
+.sec-head p{max-width:420px;color:var(--text-2);font-weight:300}
+.sec-head a{color:var(--copper-2)}
+.alt{background:var(--bg-2)}
+.blk-title{font-family:var(--label);font-weight:400;letter-spacing:.3em;text-transform:uppercase;font-size:13px;color:var(--copper);margin-bottom:24px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:2px;font-family:var(--label);font-weight:400;font-size:13.5px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;transition:background .3s,color .3s,border-color .3s;white-space:nowrap;justify-content:center}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-copper{background:var(--copper);color:#14110f}
+.btn-copper:hover{background:var(--copper-2)}
+.btn-line{border-color:var(--copper);color:var(--copper-2)}
+.btn-line:hover{background:var(--copper);color:#14110f}
+
+/* logo */
+.logo{display:block;color:var(--text);--logo-bg:var(--bg)}
+.logo svg{display:block;height:62px;width:62px}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s,padding .3s;padding:14px 0;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(13,12,11,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:var(--line-2);padding:7px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.menu{display:flex;gap:30px;list-style:none;align-items:center}
+.menu > li > a{display:inline-block;padding:10px 0;text-decoration:none;font-family:var(--label);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--text-2);transition:color .25s}
+.menu > li > a:hover{color:var(--copper-2)}
+.has-sub{position:relative}
+.has-sub > a::after{content:"";display:inline-block;width:5px;height:5px;margin-left:9px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg);vertical-align:3px}
+.sub{position:absolute;top:100%;left:-24px;min-width:290px;margin-top:10px;padding:12px 0;list-style:none;background:rgba(19,17,16,.98);border:1px solid var(--line);box-shadow:0 24px 50px -20px rgba(0,0,0,.8);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s}
+.sub::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.has-sub:hover .sub,.has-sub:focus-within .sub{opacity:1;visibility:visible;transform:none}
+.sub a{display:block;padding:10px 24px;text-decoration:none;font-size:15px;color:var(--text);transition:background .2s,color .2s}
+.sub a small{display:block;font-size:12.5px;color:var(--muted);font-weight:300}
+.sub a:hover{background:var(--copper-dim);color:var(--copper-2)}
+.m-cta{display:none}
+.burger{display:none;background:none;border:0;width:44px;height:44px;position:relative}
+.burger span{position:absolute;left:10px;right:10px;height:1.5px;background:var(--text);transition:.3s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+body.menu-open .burger span:nth-child(1){top:21px;transform:rotate(45deg)}
+body.menu-open .burger span:nth-child(2){opacity:0}
+body.menu-open .burger span:nth-child(3){top:21px;transform:rotate(-45deg)}
+
+/* hero */
+.hero{padding:160px 0 100px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:900px;height:900px;right:-260px;top:-220px;border-radius:50%;background:radial-gradient(circle,rgba(196,154,126,.13) 0%,rgba(196,154,126,0) 65%);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,82px);margin:26px 0 28px}
+.hero .lead{margin-bottom:40px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-note{margin-top:38px;display:flex;align-items:center;gap:14px;font-size:14px;color:var(--text-2);font-weight:300}
+.hero-note .dot{width:8px;height:8px;border-radius:50%;background:var(--copper);box-shadow:0 0 0 0 rgba(196,154,126,.5);animation:pulse 2.4s infinite;flex:none}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(196,154,126,0)}100%{box-shadow:0 0 0 0 rgba(196,154,126,0)}}
+.hero-art{position:relative;height:620px}
+.hero-art .ph{position:absolute;overflow:hidden}
+.hero-art .ph img,.photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.82) brightness(.9) contrast(1.03)}
+.ph-main{left:12%;top:0;width:58%;height:88%;border-radius:400px 400px 4px 4px;outline:1px solid var(--line);outline-offset:10px}
+.ph-2{right:0;top:14%;width:36%;height:42%;border-radius:4px}
+.ph-3{left:0;bottom:0;width:38%;height:36%;border-radius:4px;border:6px solid var(--bg)}
+.badge{position:absolute;right:3%;bottom:5%;width:150px;height:150px;border-radius:50%;background:var(--bg);border:1px solid var(--line);display:grid;place-items:center}
+.badge svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+.badge svg.ring text{font-family:var(--label);font-size:10.6px;letter-spacing:3.4px;fill:var(--copper);text-transform:uppercase}
+.badge .logo svg{height:60px;width:60px}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2);overflow:hidden;padding:18px 0;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:42px;animation:marq 46s linear infinite;font-family:var(--serif);text-transform:uppercase;letter-spacing:.08em;font-size:22px;color:var(--text-2)}
+.marquee-track span{display:inline-flex;align-items:center;gap:42px}
+.marquee-track span::after{content:"";width:5px;height:5px;transform:rotate(45deg);background:var(--copper)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:46px 28px;border-right:1px solid var(--line-2)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--serif);font-size:46px;font-weight:400;line-height:1;color:var(--copper)}
+.stat b small{font-size:22px}
+.stat span{display:block;margin-top:14px;font-size:14px;color:var(--text-2);font-weight:300}
+.stats-sec{padding:0;border-bottom:1px solid var(--line-2)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:84px;align-items:center}
+.about-photos{position:relative;height:600px}
+.about-photos .a1{position:absolute;left:0;top:0;width:70%;height:84%;border-radius:4px;overflow:hidden}
+.about-photos .a2{position:absolute;right:0;bottom:0;width:48%;height:52%;border-radius:4px;overflow:hidden;border:8px solid var(--bg)}
+.about-photos::before{content:"";position:absolute;left:-14px;top:-14px;width:70%;height:84%;border:1px solid var(--line);border-radius:4px}
+.about h2{margin:18px 0 28px}
+.about p{color:var(--text-2);margin-bottom:18px;font-weight:300}
+.about p b{color:var(--text);font-weight:500}
+.quote{font-family:var(--serif);font-style:italic;font-size:27px;line-height:1.35;color:var(--copper-2);border-left:1px solid var(--copper);padding:4px 0 4px 26px;margin:36px 0}
+.quote cite{display:block;margin-top:12px;font-family:var(--label);font-style:normal;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.facts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;margin-top:30px}
+.facts li{display:flex;gap:12px;font-size:14.5px;color:var(--text-2);font-weight:300}
+.facts li::before{content:"";flex:none;width:7px;height:7px;margin-top:9px;transform:rotate(45deg);border:1px solid var(--copper)}
+
+/* courses: sub-navigation */
+.c-subnav{position:sticky;top:var(--head-h);z-index:20;display:flex;overflow-x:auto;scrollbar-width:none;background:var(--bg-2);border-bottom:1px solid var(--line);margin-bottom:72px}
+.c-subnav::-webkit-scrollbar{display:none}
+.c-subnav a{flex:none;position:relative;padding:20px 26px;text-decoration:none;font-family:var(--label);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);white-space:nowrap;transition:color .25s}
+.c-subnav a b{font-weight:400;color:var(--copper);margin-right:10px;opacity:.7}
+.c-subnav a::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--copper);transform:scaleX(0);transition:transform .3s}
+.c-subnav a:hover{color:var(--text)}
+.c-subnav a.active{color:var(--copper-2)}
+.c-subnav a.active b{opacity:1}
+.c-subnav a.active::after{transform:scaleX(1)}
+
+/* course block */
+.course{scroll-margin-top:90px;padding-bottom:96px;margin-bottom:96px;border-bottom:1px solid var(--line)}
+.c-kicker{font-family:var(--label);letter-spacing:.3em;text-transform:uppercase;font-size:12.5px;color:var(--copper)}
+.course-head{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;margin-bottom:60px}
+.course-head h3{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(42px,5.2vw,70px);line-height:1;margin:18px 0 22px}
+.course-head p{color:var(--text-2);font-weight:300;font-size:17px;max-width:560px}
+.c-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;list-style:none}
+.c-meta li{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);padding:9px 16px;font-size:13.5px;color:var(--text-2)}
+.c-meta svg{width:16px;height:16px;stroke:var(--copper);fill:none;stroke-width:1.5;flex:none}
+.course-head .photo{height:380px;border-radius:200px 200px 4px 4px;overflow:hidden;outline:1px solid var(--line);outline-offset:10px}
+.c-cols{display:grid;grid-template-columns:1.05fr .95fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:64px}
+.c-cols > div{padding:48px 56px 48px 0}
+.c-cols > div + div{padding:48px 0 48px 56px;border-left:1px solid var(--line)}
+.program{list-style:none;counter-reset:p}
+.program li{counter-increment:p;display:grid;grid-template-columns:64px 1fr;align-items:center;padding:11px 0}
+.program li::before{content:counter(p) ".";font-family:var(--serif);font-size:44px;line-height:1;color:var(--copper);padding-right:18px;border-right:1px solid var(--line);height:54px;display:flex;align-items:center}
+.program li span{padding-left:22px;font-size:17px}
+.program li span small{display:block;color:var(--muted);font-size:14px;font-weight:300}
+.bonus{margin-top:26px;border:1px solid var(--line);padding:18px 24px;display:flex;align-items:center;gap:22px}
+.bonus svg{width:52px;height:24px;flex:none;stroke:var(--copper);fill:none;stroke-width:1.4}
+.bonus p{font-family:var(--label);letter-spacing:.14em;text-transform:uppercase;font-size:13px;line-height:1.6;color:var(--text-2);border-left:1px solid var(--line);padding-left:22px}
+.bonus p b{color:var(--copper);font-weight:400}
+.incl-list{list-style:none;display:grid;gap:26px}
+.incl-list li{display:flex;gap:20px;align-items:center}
+.ic-ring{flex:none;width:62px;height:62px;border-radius:50%;border:1px solid var(--copper);display:grid;place-items:center}
+.ic-ring svg{width:28px;height:28px;stroke:var(--copper);fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.incl-list b{display:block;font-weight:500;font-size:17px}
+.incl-list span{font-size:14.5px;color:var(--text-2);font-weight:300}
+
+/* course price cards */
+.price-cards{display:grid;grid-template-columns:1.12fr .88fr;gap:24px}
+.pc{border:1px solid var(--line);border-radius:4px;padding:42px 42px 38px;background:var(--bg);display:flex;flex-direction:column}
+.pc.dark{background:var(--bg-3)}
+.pc-top{display:flex;align-items:center;gap:18px;padding-bottom:22px;margin-bottom:14px;border-bottom:1px solid var(--line-2)}
+.pc-top svg{width:42px;height:42px;stroke:var(--copper);fill:none;stroke-width:1.2;flex:none}
+.pc-top b{display:block;font-family:var(--label);font-weight:400;letter-spacing:.24em;text-transform:uppercase;font-size:16px;color:var(--copper)}
+.pc-top span{font-size:14px;color:var(--muted);font-weight:300}
+.pc .btn{margin-top:auto;align-self:stretch;white-space:normal;text-align:center}
+.price-cards > *,.c-duo > *{min-width:0}
+.pc .pnote{margin:14px 0 30px}
+.big-price{font-family:var(--serif);font-size:72px;line-height:1;color:var(--copper);margin:14px 0 6px}
+.big-price small{font-family:var(--sans);font-size:18px;margin-left:8px}
+.pc-sub{font-family:var(--label);letter-spacing:.16em;text-transform:uppercase;font-size:14px;color:var(--text)}
+.pc-sub span{color:var(--copper-2)}
+.group{border-top:1px solid var(--line-2);padding-top:18px;margin-top:20px}
+.group .g-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}
+.group b{font-weight:500;font-size:16px}
+.pill{font-family:var(--label);font-size:11px;font-weight:400;padding:5px 10px;border:1px solid var(--line);text-transform:uppercase;letter-spacing:.14em;white-space:nowrap;color:var(--text-2)}
+.pill.open{border-color:var(--copper);color:var(--copper-2)}
+.group p{font-size:14.5px;color:var(--text-2);font-weight:300}
+.cd{display:flex;gap:8px;margin-top:14px}
+.cd div{border:1px solid var(--line);padding:8px 0;width:62px;text-align:center}
+.cd b{display:block;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1;color:var(--copper-2)}
+.cd small{font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+.pc.dark .btn{margin-top:30px}
+.pc-gift{display:flex;gap:16px;align-items:center;padding:18px 20px;margin-bottom:30px;border:1px dashed var(--line);text-decoration:none;font-size:14.5px;color:var(--text-2);font-weight:300;transition:background .25s}
+.pc-gift:hover{background:var(--copper-dim)}
+.pc-gift svg{width:26px;height:26px;flex:none;stroke:var(--copper);fill:none;stroke-width:1.3;stroke-linejoin:round}
+.pc-gift b{font-weight:500;color:var(--copper-2)}
+
+/* other courses */
+.c-duo{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.c-duo .course{margin:0;padding:0;border:0}
+.c-card{border:1px solid var(--line);border-radius:4px;padding:46px 42px 42px;display:flex;flex-direction:column;gap:20px;background:var(--bg);height:100%}
+.c-card h3{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(32px,3.4vw,44px);line-height:1.05}
+.c-card > p{color:var(--text-2);font-weight:300}
+.c-dl{display:grid;border-top:1px solid var(--line-2);margin-top:6px}
+.c-dl div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line-2)}
+.c-dl dt{font-family:var(--label);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--copper);padding-top:3px}
+.c-dl dd{font-size:15px;color:var(--text-2);font-weight:300}
+.c-dl dd.v{font-family:var(--serif);font-size:24px;color:var(--copper-2);font-weight:400;line-height:1.2}
+.c-card .btn{margin-top:auto;align-self:flex-start}
+.c-gift{margin-top:96px}
+
+/* service price (studio / away) */
+.panel-head{text-align:center;margin-bottom:60px}
+.panel-head .k{font-family:var(--label);letter-spacing:.42em;text-transform:uppercase;font-size:15px;color:var(--copper)}
+.panel-head h2{font-size:clamp(36px,4.8vw,62px);margin-top:12px;position:relative;padding-top:20px}
+.panel-head h2::before{content:"";position:absolute;top:0;left:50%;width:140px;height:1px;margin-left:-70px;background:linear-gradient(90deg,transparent,var(--copper),transparent)}
+.panel-head p{margin-top:18px;color:var(--text-2);font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:13px}
+.panel-head p svg{display:inline-block;vertical-align:-3px;margin-right:8px;width:16px;height:16px;stroke:var(--copper);fill:none;stroke-width:1.6}
+.pcols{display:grid;grid-template-columns:1fr 1fr;gap:0 80px}
+.pblock{margin-bottom:46px}
+.pblock + .pblock{border-top:1px solid var(--line);padding-top:36px}
+.pblock h4{font-family:var(--label);font-weight:500;letter-spacing:.2em;text-transform:uppercase;font-size:17px;color:var(--copper);margin-bottom:14px}
+.pblock h4 span{font-weight:300;letter-spacing:.06em;font-size:15px;color:var(--copper-2);opacity:.85}
+.prow{display:flex;align-items:baseline;gap:14px;padding:11px 0}
+.prow .pn{font-size:16.5px;color:var(--text);font-weight:400;display:flex;gap:18px;align-items:baseline}
+.prow .pn i{font-style:normal;color:var(--text-2);font-variant-numeric:tabular-nums;min-width:40px}
+.prow .ln{flex:1;height:1px;background:var(--line);min-width:24px;transform:translateY(-4px)}
+.prow .pv{font-family:var(--serif);font-size:27px;font-weight:400;color:var(--copper);white-space:nowrap;line-height:1}
+.prow .pv small{font-family:var(--sans);font-size:13px;margin-left:3px}
+.prow .pv u{text-decoration:none;font-family:var(--sans);font-size:13px;color:var(--muted);margin-left:8px}
+.prow .pv .from{font-family:var(--sans);font-size:13px;margin-right:4px}
+.prow .pv.txt{font-family:var(--sans);font-size:14px}
+.prow.bul .pn{padding-left:6px}
+.prow.bul .pn::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--copper);flex:none;transform:translateY(-2px)}
+.pnote{font-style:italic;font-size:14px;color:var(--copper-2);opacity:.85;margin-top:6px}
+.pplus{font-size:16px;color:var(--copper-2);margin-top:8px}
+.pplus small{font-size:13px;color:var(--text-2)}
+.price-foot{margin-top:10px;padding-top:28px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:var(--text-2);font-size:14.5px;font-weight:300}
+
+/* gift */
+.gift-box{border:1px solid var(--line);border-radius:4px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;min-height:440px;background:var(--bg-3)}
+.gift-box .photo{position:relative;min-height:440px}
+.gift-box .photo img{position:absolute;inset:0}
+.gift-box .gb-body{padding:60px 56px;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.gift-box h3{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(32px,3.6vw,48px);line-height:1.05}
+.gift-box h3 em{font-style:normal;color:var(--copper)}
+.gift-box p{color:var(--text-2);font-weight:300}
+
+/* gallery */
+.g-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;grid-auto-flow:dense;gap:12px}
+.g-item{position:relative;overflow:hidden;border-radius:3px;cursor:zoom-in;background:var(--bg-3);border:0;padding:0;color:#fff;text-align:left}
+.g-item img{width:100%;height:100%;object-fit:cover;filter:saturate(.8) brightness(.86);transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s}
+.g-item:hover img{transform:scale(1.05);filter:saturate(.95) brightness(.95)}
+.g-item figcaption{position:absolute;inset:auto 0 0 0;padding:40px 18px 16px;font-size:13.5px;background:linear-gradient(transparent,rgba(0,0,0,.8));opacity:0;transform:translateY(8px);transition:.35s;color:var(--text)}
+.g-item:hover figcaption,.g-item:focus-visible figcaption{opacity:1;transform:none}
+.g-item.tall{grid-row:span 2}
+.g-item.wide{grid-column:span 2}
+.g-more{margin-top:42px;text-align:center}
+
+/* reviews */
+.rv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rv{background:var(--card);border:1px solid var(--line-2);border-radius:4px;padding:64px 30px 26px;position:relative;display:flex;flex-direction:column}
+.rv::before{content:"“";position:absolute;top:8px;left:26px;font-family:var(--serif);font-size:84px;line-height:1;color:var(--copper);opacity:.55}
+.rv p{font-family:var(--serif);font-size:20.5px;line-height:1.45;flex:1;color:var(--text)}
+.rv footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line-2);font-size:14px}
+.rv footer b{display:block;font-weight:500}
+.rv footer span{color:var(--muted);font-size:13px}
+.rv footer button{background:none;border:1px solid var(--line);padding:8px 14px;font-family:var(--label);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--copper-2);white-space:nowrap;transition:.25s}
+.rv footer button:hover{background:var(--copper);color:#14110f;border-color:var(--copper)}
+.rv-cta{border:1px solid var(--copper);border-radius:4px;padding:36px 30px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;text-decoration:none;transition:background .3s;background:var(--copper-dim)}
+.rv-cta:hover{background:rgba(196,154,126,.24)}
+.rv-cta b{font-family:var(--serif);font-size:32px;line-height:1.15;font-weight:400}
+.rv-cta span{display:inline-flex;align-items:center;gap:10px;font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:12.5px;color:var(--copper-2)}
+.rv-cta svg{width:18px;height:18px}
+.vids{margin-top:64px}
+.vids h3{font-family:var(--label);font-weight:400;letter-spacing:.3em;text-transform:uppercase;font-size:14px;color:var(--copper);margin-bottom:24px}
+.v-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.v-card{position:relative;border-radius:3px;overflow:hidden;aspect-ratio:9/12;text-decoration:none;color:#fff;display:block}
+.v-card img{width:100%;height:100%;object-fit:cover;filter:saturate(.8) brightness(.85);transition:transform .6s}
+.v-card:hover img{transform:scale(1.05)}
+.v-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.82))}
+.v-card .play{position:absolute;top:50%;left:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(13,12,11,.35);backdrop-filter:blur(4px);display:grid;place-items:center;z-index:2;transition:transform .3s,background .3s}
+.v-card:hover .play{transform:scale(1.08);background:var(--copper)}
+.v-card .play svg{width:20px;height:20px;margin-left:3px;fill:#fff}
+.v-card .vc{position:absolute;left:22px;right:22px;bottom:20px;z-index:2}
+.v-card .vc b{font-family:var(--serif);font-weight:400;font-size:28px;display:block}
+.v-card .vc span{font-size:13px;opacity:.75}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+.faq details{border-bottom:1px solid var(--line-2)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;padding:24px 0;font-family:var(--serif);font-size:24px;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--sans);font-weight:300;font-size:28px;color:var(--copper);transition:transform .3s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 40px 24px 0;color:var(--text-2);font-weight:300}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.c-box{background:var(--bg-3);border:1px solid var(--line-2);border-radius:4px;padding:50px}
+.c-box h2{font-size:clamp(32px,3.6vw,46px);margin:18px 0 18px}
+.c-info{list-style:none;display:grid;gap:22px;margin:34px 0}
+.c-info li{display:grid;grid-template-columns:46px 1fr;gap:16px;align-items:start}
+.c-info .ic{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
+.c-info .ic svg{width:19px;height:19px;stroke:var(--copper);fill:none;stroke-width:1.5}
+.c-info b{display:block;font-size:15.5px;font-weight:500}
+.c-info span,.c-info a{font-size:14.5px;color:var(--text-2);font-weight:300}
+.c-info a{text-decoration:none;border-bottom:1px solid var(--line)}
+.c-info a:hover{color:var(--copper-2)}
+.map{border-radius:3px;overflow:hidden;height:260px;background:var(--bg);border:1px solid var(--line-2)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(.9) contrast(.85) brightness(.95)}
+form{display:grid;gap:16px;margin-top:28px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label,.flabel{display:grid;gap:8px;font-family:var(--label);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:400;color:var(--text-2)}
+input,select,textarea{font:inherit;font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:15px;padding:15px 16px;border-radius:2px;border:1px solid var(--line-2);background:var(--bg);color:var(--text);transition:border-color .25s;width:100%}
+input::placeholder,textarea::placeholder{color:var(--muted)}
+select option,select optgroup{background:var(--bg-3);color:var(--text)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--copper)}
+textarea{min-height:96px;resize:vertical}
+.chips{display:flex;gap:10px;flex-wrap:wrap;position:relative}
+.chips input{position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none}
+.chips label{display:inline-block;padding:11px 18px;border:1px solid var(--line-2);cursor:pointer;font-size:11.5px;transition:.2s}
+.chips input:checked+label{border-color:var(--copper);color:var(--copper-2);background:var(--copper-dim)}
+.chips input:focus-visible+label{outline:1px solid var(--copper);outline-offset:2px}
+.form-hint{font-size:13px;color:var(--muted);font-weight:300}
+
+/* footer */
+footer.site{background:#090807;color:var(--text-2);padding:72px 0 34px;border-top:1px solid var(--line-2)}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:50px;border-bottom:1px solid var(--line-2)}
+footer.site .logo{--logo-bg:#090807}
+footer.site .logo svg{height:96px;width:96px}
+footer.site h4{color:var(--copper);font-family:var(--label);font-weight:400;letter-spacing:.3em;text-transform:uppercase;font-size:12.5px;margin-bottom:18px}
+footer.site ul{list-style:none;display:grid;gap:10px;font-size:14.5px;font-weight:300}
+footer.site a{text-decoration:none}
+footer.site a:hover{color:var(--copper-2)}
+.f-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:28px;font-size:13px;color:var(--muted)}
+
+/* floating direct */
+.fab{position:fixed;right:22px;bottom:22px;z-index:40;width:58px;height:58px;border-radius:50%;background:var(--copper);color:#14110f;display:grid;place-items:center;box-shadow:0 14px 30px -12px rgba(0,0,0,.8);transition:transform .3s,opacity .3s,background .3s;opacity:0;pointer-events:none;transform:translateY(20px)}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{background:var(--copper-2)}
+.fab svg{width:24px;height:24px}
+body.menu-open .fab{opacity:0;pointer-events:none}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,7,6,.96);display:none;align-items:center;justify-content:center;padding:60px 80px}
+.lb.open{display:flex}
+.lb figure{max-height:100%;display:flex;flex-direction:column;align-items:center;gap:16px}
+.lb img{max-height:calc(100vh - 160px);max-width:min(90vw,720px);border-radius:3px;object-fit:contain}
+.lb figcaption{color:var(--text-2);font-size:14px;text-align:center;font-family:var(--label);letter-spacing:.16em;text-transform:uppercase}
+.lb button{position:absolute;background:none;border:1px solid var(--line);color:var(--copper-2);width:50px;height:50px;border-radius:50%;font-size:22px;display:grid;place-items:center;transition:background .2s}
+.lb button:hover{background:var(--copper-dim)}
+.lb .x{top:22px;right:22px}
+.lb .prev{left:22px;top:50%;margin-top:-25px}
+.lb .next{right:22px;top:50%;margin-top:-25px}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,30px);background:var(--bg-3);border:1px solid var(--copper);color:var(--text);padding:16px 22px;font-size:14.5px;max-width:min(92vw,520px);z-index:120;opacity:0;pointer-events:none;transition:.35s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.rv-in{opacity:0;transform:translateY(26px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv-in.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv-in{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+
+/* responsive */
+@media (max-width:1060px){
+  .menu{gap:20px}
+  .menu > li > a{letter-spacing:.12em}
+  .hero-grid,.about-grid,.faq-grid{grid-template-columns:1fr}
+  .hero-art{height:540px;max-width:620px;width:100%;margin:0 auto}
+  .about-photos{height:520px;max-width:620px}
+  .course-head{grid-template-columns:1fr;gap:44px}
+  .course-head .photo{height:320px;max-width:560px;width:100%;border-radius:4px}
+  .c-cols{grid-template-columns:1fr}
+  .c-cols > div{padding:40px 0}
+  .c-cols > div + div{padding:40px 0;border-left:0;border-top:1px solid var(--line)}
+  .price-cards,.c-duo{grid-template-columns:1fr}
+  .g-grid{grid-template-columns:repeat(3,1fr)}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line-2)}
+  .contact-grid{grid-template-columns:1fr}
+  .rv-grid{grid-template-columns:1fr 1fr}
+  .pcols{grid-template-columns:1fr}
+  .pcols .pblock + .pblock,.pcols > div + div > .pblock:first-child{border-top:1px solid var(--line);padding-top:36px}
+}
+/* mobile menu */
+@media (max-width:960px){
+  .nav nav,.nav > .btn{display:none}
+  .burger{display:block}
+  body.menu-open{overflow:hidden}
+  body.menu-open header{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none;border-color:var(--line-2)}
+  body.menu-open .nav nav{display:block;position:fixed;inset:0;z-index:-1;background:var(--bg);overflow-y:auto;padding:116px 24px 48px}
+  .menu{flex-direction:column;gap:24px;text-align:center}
+  .menu > li > a{font-family:var(--serif);font-size:30px;letter-spacing:.04em;color:var(--text);padding:0}
+  .has-sub > a::after{display:none}
+  .sub{position:static;min-width:0;margin:0;padding:6px 0 0;background:none;border:0;box-shadow:none;opacity:1;visibility:visible;transform:none}
+  .sub::before{display:none}
+  .sub a{padding:5px 0;font-size:15px;color:var(--text-2)}
+  .sub a:hover{background:none}
+  .sub a small{display:none}
+  .menu > li.m-cta{display:block;margin-top:8px}
+  .menu > li.m-cta > a{font-family:var(--label);font-size:13.5px;letter-spacing:.2em;padding:16px 34px;color:#14110f}
+}
+@media (max-width:860px){
+  section{padding:84px 0}
+  .gift-box{grid-template-columns:1fr}
+  .gift-box .photo{height:320px;min-height:0}
+  .gift-box .gb-body{padding:44px 30px}
+  .v-row{grid-template-columns:1fr 1fr}
+  .v-row .v-card:last-child{display:none}
+  .course{padding-bottom:72px;margin-bottom:72px}
+  .c-gift{margin-top:72px}
+}
+@media (max-width:620px){
+  .wrap{padding:0 18px}
+  .hero{padding:120px 0 64px}
+  .hero-art{height:430px}
+  .badge{width:116px;height:116px}
+  .badge .logo svg{height:46px;width:46px}
+  .badge svg.ring text{font-size:10.4px}
+  .stat{padding:30px 16px}
+  .stat b{font-size:36px}
+  .about-photos{height:420px}
+  .facts{grid-template-columns:1fr}
+  .c-subnav{margin:0 -18px 56px}
+  .c-subnav a{padding:16px 16px;font-size:12px;letter-spacing:.12em}
+  .course-head .photo{height:260px}
+  .c-meta li{font-size:13px;padding:8px 12px}
+  .program li{grid-template-columns:52px 1fr}
+  .program li::before{font-size:36px;height:46px;padding-right:12px}
+  .program li span{padding-left:16px;font-size:16px}
+  .incl-list li{gap:16px}
+  .ic-ring{width:52px;height:52px}
+  .ic-ring svg{width:24px;height:24px}
+  .pc,.c-card{padding:32px 20px 28px}
+  .big-price{font-size:58px}
+  .c-dl div{grid-template-columns:1fr;gap:4px}
+  .panel-head p{font-size:12px;letter-spacing:.12em;line-height:1.8}
+  .panel-head .k{font-size:13px;letter-spacing:.3em}
+  .prow .pn{font-size:15px;gap:12px}
+  .prow .pv{font-size:23px}
+  .prow .pv u{display:block;margin:4px 0 0;text-align:right}
+  .g-grid{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+  .rv-grid{grid-template-columns:1fr}
+  .c-box{padding:34px 20px}
+  .f2{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr}
+  .lb{padding:70px 12px}
+  .lb .prev,.lb .next{top:auto;bottom:18px;margin:0}
+  .lb .prev{left:calc(50% - 62px)}.lb .next{right:calc(50% - 62px)}
+  .cd div{width:56px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- Логотип (векторний, повторює лого @jmmakeupstudio) -->
+  <symbol id="jm-logo" viewBox="0 0 100 100" font-family="Oswald, 'Arial Narrow', sans-serif">
+    <text x="50" y="58" text-anchor="middle" font-weight="700" font-size="70" fill="currentColor" textLength="84" lengthAdjust="spacingAndGlyphs">JM</text>
+    <rect x="8" y="58" width="84" height="17" fill="currentColor"/>
+    <text x="50" y="71.6" text-anchor="middle" font-weight="500" font-size="13.5" style="fill:var(--logo-bg)" textLength="72" lengthAdjust="spacingAndGlyphs">MAKE-UP</text>
+    <text x="50" y="95" text-anchor="middle" font-weight="300" font-size="19" fill="currentColor" textLength="76" lengthAdjust="spacingAndGlyphs">STUDIO</text>
+  </symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-dm" viewBox="0 0 24 24"><path d="M21 3 3 10.5l7 2.5m11-10-8 18-3-8m11-10L10 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.8 2.9-6.5 6.5-6.5s6.5 2.7 6.5 6.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 13.5c2.6 0 4.5 2 4.5 5"/></symbol>
+  <symbol id="i-person" viewBox="0 0 40 40"><circle cx="20" cy="13" r="7"/><path d="M6 36c0-8 6-13 14-13s14 5 14 13"/></symbol>
+  <symbol id="i-group" viewBox="0 0 40 40"><circle cx="20" cy="12" r="5.5"/><circle cx="9" cy="15" r="4.5"/><circle cx="31" cy="15" r="4.5"/><path d="M10 34c0-7 4.5-11 10-11s10 4 10 11"/><path d="M2 32c0-5 3-8 7-8M38 32c0-5-3-8-7-8"/></symbol>
+</svg>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="JM Make-up Studio — на головну"><svg viewBox="0 0 100 100" role="img"><use href="#jm-logo"/></svg></a>
+    <nav aria-label="Головне меню" id="mainNav">
+      <ul class="menu" id="menu">
+        <li><a href="#about">Про студію</a></li>
+        <li class="has-sub"><a href="#courses">Курси</a>
+          <ul class="sub">
+            <li><a href="#c-self">«Макіяж для себе»<small>група 8000 грн · індивідуально від 4350 грн</small></a></li>
+            <li><a href="#c-pro">«Візажист PRO»<small>професія візажиста</small></a></li>
+            <li><a href="#c-up">Підвищення кваліфікації<small>для практикуючих візажистів</small></a></li>
+            <li><a href="#c-gift">Подарунковий сертифікат<small>навчання в подарунок</small></a></li>
+          </ul>
+        </li>
+        <li class="has-sub"><a href="#studio">Макіяж і зачіски</a>
+          <ul class="sub">
+            <li><a href="#studio">У студії<small>макіяж від 2000 грн</small></a></li>
+            <li><a href="#away">На виїзд<small>макіяж від 5400 грн</small></a></li>
+          </ul>
+        </li>
+        <li><a href="#reviews">Відгуки</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+        <li class="m-cta"><a class="btn btn-copper" href="#contacts">Записатися</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-line" href="#contacts">Записатися</a>
+    <button class="burger" aria-label="Меню" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="rv-in">
+      <span class="eyebrow">Make up school · Kyiv</span>
+      <h1>Професійний макіяж — <em>твоїми руками</em></h1>
+      <p class="lead">Студія та школа макіяжу Юлії Микитчук у центрі Києва. Навчаємо робити той самий макіяж, за яким раніше йшли до візажиста, — а для важливих подій створюємо образи у студії та на виїзд.</p>
+      <div class="hero-cta">
+        <a class="btn btn-copper" href="#courses">Курси макіяжу</a>
+        <a class="btn btn-line" href="#studio">Макіяж та зачіски</a>
+      </div>
+      <p class="hero-note"><span class="dot"></span><span id="heroNote">Денна міні-група стартує 11 січня. До 6 учениць — місця обмежені.</span></p>
+    </div>
+    <div class="hero-art rv-in" aria-hidden="true">
+      <div class="ph ph-main"><img src="img/w07.jpg" alt=""></div>
+      <div class="ph ph-2"><img src="img/w12.jpg" alt=""></div>
+      <div class="ph ph-3"><img src="img/w05.jpg" alt="" style="object-position:center 30%"></div>
+      <div class="badge">
+        <svg class="ring" viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#circ">Make up school · Kyiv · Make up school · Kyiv ·</textPath></text></svg>
+        <span class="logo"><svg viewBox="0 0 100 100"><use href="#jm-logo"/></svg></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Макіяж для себе</span><span>Візажист PRO</span><span>Smoky eyes</span><span>Голлівудський макіяж</span><span>Макіяж для фотосесії</span><span>Зачіски</span><span>Сервіс на виїзд</span>
+    <span>Макіяж для себе</span><span>Візажист PRO</span><span>Smoky eyes</span><span>Голлівудський макіяж</span><span>Макіяж для фотосесії</span><span>Зачіски</span><span>Сервіс на виїзд</span>
+  </div>
+</div>
+
+<section class="stats-sec">
+  <div class="wrap stats">
+    <div class="stat rv-in"><b>8000 <small>грн</small></b><span>повний курс «Макіяж для себе» у міні-групі</span></div>
+    <div class="stat rv-in"><b>до 6</b><span>учениць у міні-групі — увага кожній</span></div>
+    <div class="stat rv-in"><b>2–2,5 <small>год</small></b><span>триває кожен урок</span></div>
+    <div class="stat rv-in"><b>19K</b><span>читачок блогу Юлії @juliamykytchuk</span></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photos rv-in">
+      <div class="a1 photo"><img src="img/w10.jpg" alt="Юлія Микитчук на занятті з ученицею" loading="lazy"></div>
+      <div class="a2 photo"><img src="img/w06.jpg" alt="Випускниця з сертифікатом про навчання" loading="lazy"></div>
+    </div>
+    <div class="rv-in">
+      <span class="eyebrow">Про студію</span>
+      <h2>Студія макіяжу <em>в центрі Києва</em></h2>
+      <p><b>JM Make-up Studio</b> — студія та школа макіяжу біля Майдану Незалежності. Тут навчають робити професійний макіяж самостійно, а для важливих подій і зйомок створюють образи у студії та на виїзд.</p>
+      <p>Засновниця — <b>Юлія Микитчук</b>: візажистка й авторка навчальних програм, яка працює з селебріті, брендами та в медіа. На заняттях — люксова та професійна косметика, живі демонстрації, зрозуміла теорія і максимум практики під її особистим супроводом.</p>
+      <blockquote class="quote">«Найцінніше для мене — почути наприкінці заняття: “Я навіть не думала, що сама можу так зробити!”»<cite>— Юлія Микитчук</cite></blockquote>
+      <ul class="facts">
+        <li>Авторські навчальні програми</li>
+        <li>Робота з селебріті, брендами та медіа</li>
+        <li>Індивідуально або в міні-групі</li>
+        <li>Макіяж та зачіски у студії й на виїзд</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="alt" id="courses">
+  <div class="wrap">
+    <div class="sec-head rv-in">
+      <div><span class="eyebrow">Навчання</span><h2>Курси <em>студії</em></h2></div>
+      <p>Від макіяжу для себе до професії візажиста. Обери курс — нижче програма, що входить у навчання та вартість.</p>
+    </div>
+
+    <nav class="c-subnav" id="cSub" aria-label="Курси">
+      <a href="#c-self"><b>01</b>Макіяж для себе</a>
+      <a href="#c-pro"><b>02</b>Візажист PRO</a>
+      <a href="#c-up"><b>03</b>Підвищення кваліфікації</a>
+      <a href="#c-gift"><b>04</b>Сертифікат</a>
+    </nav>
+
+    <!-- 01 — МАКІЯЖ ДЛЯ СЕБЕ -->
+    <article class="course" id="c-self" data-spy>
+      <div class="course-head rv-in">
+        <div>
+          <span class="c-kicker">Курс 01 · Індивідуальне / групове навчання</span>
+          <h3>Макіяж для себе</h3>
+          <p>Вчимося робити макіяж на собі — від ніжного денного до smoky eyes та голлівудського образу. Після курсу ти впевнено зробиш макіяж на кожен день, на свято та для фото.</p>
+          <ul class="c-meta">
+            <li><svg><use href="#i-book"/></svg>5 уроків</li>
+            <li><svg><use href="#i-clock"/></svg>2–2,5 години урок</li>
+            <li><svg><use href="#i-users"/></svg>Індивідуально або до 6 осіб</li>
+            <li><svg><use href="#i-pin"/></svg>Майдан Незалежності</li>
+          </ul>
+        </div>
+        <div class="photo"><img src="img/w04.jpg" alt="Випускниці курсу «Макіяж для себе» з сертифікатами" loading="lazy" style="object-position:center 25%"></div>
+      </div>
+
+      <div class="c-cols rv-in">
+        <div>
+          <h4 class="blk-title">Програма курсу</h4>
+          <ol class="program">
+            <li><span>Щоденний макіяж<small>від натурального до виразного</small></span></li>
+            <li><span>Універсальний макіяж<small>на всі випадки</small></span></li>
+            <li><span>Макіяж для святкових заходів<small>та фотосесії</small></span></li>
+            <li><span>Smoky eyes<small>акцент на очі</small></span></li>
+            <li><span>Стрілки<small>голлівудський макіяж</small></span></li>
+          </ol>
+          <div class="bonus">
+            <svg viewBox="0 0 52 24"><path d="M3 6c7 9 39 9 46 0"/><path d="M8 10 5 17M14 12l-2 8M20 13l-1 8M26 13.5V22M32 13l1 8M38 12l2 8M44 10l3 7"/></svg>
+            <p><b>+ Навчимося використовувати</b><br>накладні вії-пучки по бажанню</p>
+          </div>
+        </div>
+        <div>
+          <h4 class="blk-title">Що входить у навчання</h4>
+          <ul class="incl-list">
+            <li><span class="ic-ring"><svg viewBox="0 0 28 28"><path d="M11 3h6v4h-6zM10 7h8l1.5 3v14a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1V10z"/><path d="M11 15h6v6h-6z"/></svg></span><p><b>Усі матеріали надаються</b><span>Косметика люкс та професійного сегменту</span></p></li>
+            <li><span class="ic-ring"><svg viewBox="0 0 28 28"><path d="M5 23l8.5-8.5"/><path d="M13.5 14.5c1.5-3 4-6.5 8-10.5 1-1 2.5.5 1.5 1.5-4 4-7.5 6.5-10.5 8z"/><path d="M12 13l3 3"/></svg></span><p><b>Теорія + демонстрація</b><span>Практика з відпрацюванням</span></p></li>
+            <li><span class="ic-ring"><svg viewBox="0 0 28 28"><path d="M5 11h18l-1.5 12h-15z"/><path d="M10 11V8a4 4 0 0 1 8 0v3"/><path d="M5 15h18"/></svg></span><p><b>Аналіз косметички</b><span>Підбір та рекомендації</span></p></li>
+            <li><span class="ic-ring"><svg viewBox="0 0 28 28"><rect x="4" y="6" width="20" height="14" rx="1"/><path d="M8 11h12M8 15h7"/><path d="M17 20v4l2.5-1.5L22 24v-4"/></svg></span><p><b>Сертифікат</b><span>Після завершення курсу</span></p></li>
+          </ul>
+        </div>
+      </div>
+
+      <h4 class="blk-title rv-in">Вартість та формат</h4>
+      <div class="price-cards rv-in">
+        <div class="pc">
+          <div class="pc-top"><svg><use href="#i-person"/></svg><div><b>Індивідуально</b><span>у зручний для тебе час</span></div></div>
+          <div class="prow"><span class="pn">1 урок</span><span class="ln"></span><span class="pv">4350<small>грн</small><u>(100$)</u></span></div>
+          <div class="prow"><span class="pn">Пакет 2 уроки</span><span class="ln"></span><span class="pv">8000<small>грн</small><u>(185$)</u></span></div>
+          <div class="prow"><span class="pn">Пакет 3 уроки</span><span class="ln"></span><span class="pv">11 100<small>грн</small><u>(255$)</u></span></div>
+          <div class="prow"><span class="pn">Повний курс (5 уроків)</span><span class="ln"></span><span class="pv">15 000<small>грн</small><u>(350$)</u></span></div>
+          <p class="pnote">Тривалість уроку — 2–2,5 години.</p>
+          <a class="pc-gift" href="#c-gift"><svg viewBox="0 0 24 24"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13"/><path d="M12 7c-1.5-3-5-3.5-5-1.2C7 7 9 7 12 7zM12 7c1.5-3 5-3.5 5-1.2C17 7 15 7 12 7z"/></svg><span>Індивідуальні уроки можна подарувати — <b>подарунковий сертифікат</b></span></a>
+          <a class="btn btn-line" href="#contacts" data-course="«Макіяж для себе» — індивідуально">Записатися індивідуально</a>
+        </div>
+        <div class="pc dark">
+          <div class="pc-top"><svg><use href="#i-group"/></svg><div><b>У групі</b><span>повний курс · 5 уроків</span></div></div>
+          <div class="big-price">8000<small>грн</small></div>
+          <p class="pc-sub">Міні-група <span>до 6 осіб</span></p>
+          <div class="group">
+            <div class="g-top"><b>Денна група</b><span class="pill open">Набір відкрито</span></div>
+            <p>11, 13, 15, 18, 20 січня · 12:00–14:30</p>
+            <div class="cd" id="countdown" aria-label="До старту денної групи">
+              <div><b data-cd="d">–</b><small>днів</small></div>
+              <div><b data-cd="h">–</b><small>год</small></div>
+              <div><b data-cd="m">–</b><small>хв</small></div>
+            </div>
+          </div>
+          <div class="group">
+            <div class="g-top"><b>Вечірня група</b><span class="pill" id="eveningPill">Навчання триває</span></div>
+            <p>16, 18, 20, 22, 24 грудня · 19:00–21:30</p>
+          </div>
+          <a class="btn btn-copper" href="#contacts" data-course="«Макіяж для себе» — міні-група">Забронювати місце</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 02 / 03 — ПРОФЕСІЙНІ КУРСИ -->
+    <!-- Коли студія надасть програму, тривалість і ціну — заповнити поля нижче -->
+    <div class="c-duo">
+      <article class="course rv-in" id="c-pro" data-spy>
+        <div class="c-card">
+          <span class="c-kicker">Курс 02 · Професія</span>
+          <h3>«Візажист PRO»</h3>
+          <p>Курс для тих, хто хоче освоїти професію візажиста та працювати з клієнтами.</p>
+          <dl class="c-dl">
+            <div><dt>Хто веде</dt><dd>Юлія Микитчук — візажистка, працює з селебріті, брендами та в медіа</dd></div>
+            <div><dt>Програма</dt><dd>Надішлемо детальну програму та дати старту в Direct</dd></div>
+            <div><dt>Вартість</dt><dd class="v">за запитом</dd></div>
+          </dl>
+          <a class="btn btn-line" href="#contacts" data-course="«Візажист PRO»">Отримати програму</a>
+        </div>
+      </article>
+      <article class="course rv-in" id="c-up" data-spy>
+        <div class="c-card">
+          <span class="c-kicker">Курс 03 · Для візажистів</span>
+          <h3>Підвищення кваліфікації</h3>
+          <p>Для практикуючих візажистів, які хочуть оновити техніки та прокачати окремі навички.</p>
+          <dl class="c-dl">
+            <div><dt>Хто веде</dt><dd>Юлія Микитчук — авторка навчальних програм</dd></div>
+            <div><dt>Програма</dt><dd>Надішлемо деталі та формат навчання в Direct</dd></div>
+            <div><dt>Вартість</dt><dd class="v">за запитом</dd></div>
+          </dl>
+          <a class="btn btn-line" href="#contacts" data-course="Підвищення кваліфікації">Дізнатися деталі</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- 04 — СЕРТИФІКАТ -->
+    <article class="c-gift rv-in" id="c-gift" data-spy style="scroll-margin-top:90px">
+      <div class="gift-box">
+        <div class="photo"><img src="img/w08.jpg" alt="Учениця з букетом після заняття за подарунковим сертифікатом" loading="lazy" style="object-position:center 35%"></div>
+        <div class="gb-body">
+          <span class="c-kicker">04 · Подарунковий сертифікат</span>
+          <h3>Подаруй подрузі <em>навчання макіяжу</em></h3>
+          <p>Сертифікат на індивідуальні уроки — подарунок, який приносить радість щодня. Так одна з наших учениць прийшла на свої перші заняття — і пішла з власним повсякденним, але виразним макіяжем.</p>
+          <div><a class="btn btn-copper" href="#contacts" data-course="Подарунковий сертифікат">Замовити сертифікат</a></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- STUDIO SERVICE -->
+<section id="studio">
+  <div class="wrap">
+    <div class="panel-head rv-in">
+      <span class="k">Сервіс у студії</span>
+      <h2>Макіяж та зачіски</h2>
+      <p><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg>Київ, Бориса Грінченка 4 · Майдан Незалежності</p>
+    </div>
+    <div class="pcols rv-in">
+      <div>
+        <div class="pblock">
+          <h4>Ранній запис <span>(6:00–9:00)</span></h4>
+          <div class="prow"><span class="pn"><i>6:00</i>Макіяж раннього виходу</span><span class="ln"></span><span class="pv">4000<small>грн</small></span></div>
+          <div class="prow"><span class="pn"><i>7:00</i>Макіяж раннього виходу</span><span class="ln"></span><span class="pv">3500<small>грн</small></span></div>
+          <div class="prow"><span class="pn"><i>8:00</i>Макіяж раннього виходу</span><span class="ln"></span><span class="pv">3000<small>грн</small></span></div>
+          <div class="prow"><span class="pn"><i>9:00</i>Макіяж раннього виходу</span><span class="ln"></span><span class="pv"><span class="from">від</span>2500<small>грн</small></span></div>
+          <div class="prow"><span class="pn">Зачіска</span><span class="ln"></span><span class="pv txt">за прайсом</span></div>
+          <p class="pnote">Зачіска виконується як додаткова послуга.</p>
+        </div>
+      </div>
+      <div>
+        <div class="pblock">
+          <h4>Запис з 10:00</h4>
+          <div class="prow"><span class="pn">Денний макіяж</span><span class="ln"></span><span class="pv">2000<small>грн</small></span></div>
+          <div class="prow"><span class="pn">Коктейльний макіяж</span><span class="ln"></span><span class="pv">2500<small>грн</small></span></div>
+          <div class="prow"><span class="pn">Вечірній макіяж / для фото</span><span class="ln"></span><span class="pv">3000<small>грн</small></span></div>
+          <div class="prow"><span class="pn">+ зона декольте</span><span class="ln"></span><span class="pv">+300<small>грн</small></span></div>
+          <p class="pnote">Для вечірнього макіяжу — безкоштовно.</p>
+        </div>
+        <div class="pblock">
+          <h4>Зачіски</h4>
+          <div class="prow"><span class="pn">1–2 довжина</span><span class="ln"></span><span class="pv">600–800<small>грн</small></span></div>
+          <div class="prow"><span class="pn">3–4 довжина</span><span class="ln"></span><span class="pv">1200–1500<small>грн</small></span></div>
+          <div class="prow"><span class="pn">5–6 довжина</span><span class="ln"></span><span class="pv">1800–2300<small>грн</small></span></div>
+          <div class="prow"><span class="pn">Миття голови</span><span class="ln"></span><span class="pv">500<small>грн</small></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="price-foot rv-in">
+      <span>Бронюй дату заздалегідь — ранні слоти розбирають першими.</span>
+      <a class="btn btn-line" href="#contacts" data-course="Макіяж у студії">Записатися в студію</a>
+    </div>
+  </div>
+</section>
+
+<!-- AWAY SERVICE -->
+<section class="alt" id="away">
+  <div class="wrap">
+    <div class="panel-head rv-in">
+      <span class="k">Сервіс на виїзд</span>
+      <h2>Макіяж та зачіски</h2>
+      <p><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg>Київ · на твоїй локації</p>
+    </div>
+    <div class="pcols rv-in">
+      <div>
+        <div class="pblock">
+          <h4>Ранній виїзд <span>(6:00–8:00)</span></h4>
+          <div class="prow"><span class="pn">Макіяж</span><span class="ln"></span><span class="pv">6500<small>грн</small><u>(~150$)</u></span></div>
+          <div class="prow"><span class="pn">Макіяж + зачіска</span><span class="ln"></span><span class="pv">8700<small>грн</small><u>(~200$)</u></span></div>
+          <p class="pplus">+ трансфер <small>(оплачується окремо згідно локації)</small></p>
+        </div>
+        <div class="pblock">
+          <h4>Фото- та відеозйомка</h4>
+          <div class="prow"><span class="pn">Макіяж + зачіска</span><span class="ln"></span><span class="pv">8700<small>грн</small><u>(~200$)</u></span></div>
+          <div class="prow bul"><span class="pn">Супровід</span><span class="ln"></span><span class="pv">1500<small>грн / год</small></span></div>
+          <p class="pnote">Кількість годин обговорюється індивідуально.</p>
+        </div>
+      </div>
+      <div>
+        <div class="pblock">
+          <h4>Запис з 10:00</h4>
+          <div class="prow"><span class="pn">Макіяж будь-якої складності</span><span class="ln"></span><span class="pv">5400<small>грн</small><u>(~120$)</u></span></div>
+          <p class="pplus" style="margin:10px 0 2px">Макіяж + зачіска:</p>
+          <div class="prow bul"><span class="pn">до 4 довжини</span><span class="ln"></span><span class="pv">7400<small>грн</small><u>(~170$)</u></span></div>
+          <div class="prow bul"><span class="pn">5–6 довжина</span><span class="ln"></span><span class="pv">8300<small>грн</small><u>(~190$)</u></span></div>
+          <p class="pplus">+ трансфер <small>(оплачується окремо згідно локації)</small></p>
+        </div>
+      </div>
+    </div>
+    <div class="price-foot rv-in">
+      <span>Напиши дату, час і локацію — розрахуємо трансфер.</span>
+      <a class="btn btn-line" href="#contacts" data-course="Макіяж на виїзд">Забронювати виїзд</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head rv-in">
+      <div><span class="eyebrow">Атмосфера</span><h2>Життя <em>студії</em></h2></div>
+      <p>Заняття, випускниці та результати — просто з наших уроків.</p>
+    </div>
+    <div class="g-grid rv-in" id="gGrid">
+      <button class="g-item tall" data-cap="Друге заняття курсу «Макіяж для себе»"><img src="img/w01.jpg" alt="Учениці на занятті курсу" loading="lazy"><figcaption>Друге заняття курсу</figcaption></button>
+      <button class="g-item wide" data-cap="Випускниці курсу «Макіяж для себе»"><img src="img/w04.jpg" alt="Випускниці курсу з сертифікатами" loading="lazy" style="object-position:center 25%"><figcaption>Випускниці курсу «Макіяж для себе»</figcaption></button>
+      <button class="g-item tall" data-cap="Старт вечірньої групи"><img src="img/w02.jpg" alt="Вечірня група курсу" loading="lazy"><figcaption>Старт вечірньої групи</figcaption></button>
+      <button class="g-item" data-cap="Індивідуальне навчання"><img src="img/w07.jpg" alt="Індивідуальне заняття з макіяжу" loading="lazy" style="object-position:center 20%"><figcaption>Індивідуальне навчання</figcaption></button>
+      <button class="g-item" data-cap="Перше заняття: нюдовий макіяж із трансформацією у виразний"><img src="img/w05.jpg" alt="Група на першому занятті" loading="lazy" style="object-position:center 30%"><figcaption>Нюд → виразний образ</figcaption></button>
+      <button class="g-item tall" data-cap="Результат учениці"><img src="img/w12.jpg" alt="Вечірній макіяж учениці" loading="lazy"><figcaption>Результат учениці</figcaption></button>
+      <button class="g-item tall" data-cap="Випускниця індивідуального курсу «Макіяж для себе»"><img src="img/w06.jpg" alt="Випускниця з сертифікатом" loading="lazy" style="object-position:center 20%"><figcaption>Випускниця індивідуального курсу</figcaption></button>
+      <button class="g-item wide" data-cap="Практика під особистим супроводом"><img src="img/w10.jpg" alt="Відпрацювання техніки на занятті" loading="lazy" style="object-position:center 30%"><figcaption>Практика під супроводом</figcaption></button>
+      <button class="g-item wide" data-cap="Заняття за подарунковим сертифікатом"><img src="img/w08.jpg" alt="Учениця з букетом" loading="lazy" style="object-position:center 25%"><figcaption>Заняття за подарунковим сертифікатом</figcaption></button>
+    </div>
+    <div class="g-more"><a class="btn btn-line" href="https://www.instagram.com/jmmakeupstudio/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>Більше в Instagram</a></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="alt" id="reviews">
+  <div class="wrap">
+    <div class="sec-head rv-in">
+      <div><span class="eyebrow">Thank you</span><h2>Що кажуть <em>учениці</em></h2></div>
+      <p>Справжні повідомлення від дівчат після навчання. Усі відгуки — на сторінці <a href="https://www.instagram.com/jm__reviews/" target="_blank" rel="noopener">@jm__reviews</a>.</p>
+    </div>
+    <div class="rv-grid">
+      <article class="rv rv-in">
+        <p>Дякую за класний урок! Мені все дуже сподобалося. Ти так гарно все розповіла й показала. З тобою дуже приємно спілкуватися. Я дуже рада, що обрала саме тебе! Буду обов’язково рекомендувати тебе іншим дівчатам. Я з радістю запишуся до тебе на урок ще раз. Ти класний вчитель 💖</p>
+        <footer><div><b>Яна</b><span>індивідуальне навчання</span></div><button data-src="img/r3.jpg" data-cap="Відгук Яни">Оригінал</button></footer>
+      </article>
+      <article class="rv rv-in">
+        <p>Юльчик, а ти яка супер 🔥 Твоя енергія, твоє почуття гумору та професіоналізм — це все викликає найкращі емоції. Я дуже рада, що прийшла саме до тебе на навчання, бо ти майстер своєї справи, все було на вищому рівні. Кожен урок для мене — як цікава подорож у світ макіяжу.</p>
+        <footer><div><b>Учениця</b><span>курс «Макіяж для себе»</span></div><button data-src="img/r4.jpg" data-cap="Відгук учениці">Оригінал</button></footer>
+      </article>
+      <article class="rv rv-in">
+        <p>Юлічка, дуже вам дякую за таку приємну атмосферу, за те, що даєте можливість відкрити себе на повну, полюбити, прийняти себе таку яскраву. Ви реально фея, яка горить своєю роботою, робити нас ще прекраснішими 🌹</p>
+        <footer><div><b>Учениця</b><span>курс «Макіяж для себе»</span></div><button data-src="img/r2.jpg" data-cap="Відгук учениці">Оригінал</button></footer>
+      </article>
+      <article class="rv rv-in">
+        <p>Юля не вчить тебе нафарбуватись так, щоб тебе ніхто не впізнав 😁 Навпаки — навчає підкреслити природну красу, дає класні лайфхаки, розуміння, як працювати з різними продуктами, навички нафарбуватись по-різному, дивлячись, який у тебе запит.</p>
+        <footer><div><b>Учениця</b><span>після першого заняття</span></div><button data-src="img/r1.jpg" data-cap="Відгук учениці в сторіз">Оригінал</button></footer>
+      </article>
+      <article class="rv rv-in">
+        <p>Макіяж, твоя легка рука, енергія, звичайно почуття гумору і все, що відбувається на уроках, — все було на вищому рівні 🔥 Юльчик, моя люба вчителька, ти топ, перевірено на собі. Дуже тобі дякую за цей досвід та перші кроки професійного макіяжу ❤️</p>
+        <footer><div><b>Яна</b><span>випускниця з сертифікатом</span></div><button data-src="img/r5.jpg" data-cap="Відгук Яни">Оригінал</button></footer>
+      </article>
+      <a class="rv-cta rv-in" href="https://www.instagram.com/jm__reviews/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" style="width:32px;height:32px;color:var(--copper)"><use href="#i-ig"/></svg>
+        <b>Понад 280 публікацій із відгуками учениць і клієнток</b>
+        <span>Дивитися @jm__reviews <svg><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+
+    <div class="vids rv-in">
+      <h3>Відео-відгуки</h3>
+      <div class="v-row">
+        <a class="v-card" href="https://www.instagram.com/jm___make.up/reel/De369gItJX-/" target="_blank" rel="noopener"><img src="img/w12.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span><span class="vc"><b>Алла</b><span>курс «Макіяж для себе»</span></span></a>
+        <a class="v-card" href="https://www.instagram.com/jm___make.up/reel/De2DivbNKtW/" target="_blank" rel="noopener"><img src="img/w11.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span><span class="vc"><b>Таня</b><span>чесні враження після навчання</span></span></a>
+        <a class="v-card" href="https://www.instagram.com/jm___make.up/reel/De2ALmkNMqt/" target="_blank" rel="noopener"><img src="img/w09.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span><span class="vc"><b>Даша</b><span>чесні враження після навчання</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <div class="rv-in">
+      <span class="eyebrow">Питання</span>
+      <h2 style="margin-top:18px">Часті <em>запитання</em></h2>
+      <p class="lead" style="margin-top:22px">Не знайшла відповідь? Напиши в Direct — відповімо особисто.</p>
+    </div>
+    <div class="rv-in">
+      <details open><summary>Скільки коштує курс «Макіяж для себе»?</summary><p>У міні-групі повний курс коштує 8000 грн. Індивідуально — 4350 грн за урок, пакет 2 уроки — 8000 грн, 3 уроки — 11 100 грн, повний курс із 5 уроків — 15 000 грн.</p></details>
+      <details><summary>Скільки людей у групі та скільки триває урок?</summary><p>Міні-група — до 6 осіб, тож кожна учениця отримує увагу. Урок триває 2–2,5 години: денна група займається з 12:00 до 14:30, вечірня — з 19:00 до 21:30.</p></details>
+      <details><summary>Чи потрібно купувати косметику для навчання?</summary><p>Ні, усі матеріали надаються — косметика люкс та професійного сегменту. Свою косметичку теж бери: проаналізуємо її, підберемо засоби й дамо рекомендації.</p></details>
+      <details><summary>Чи робите макіяж на виїзд?</summary><p>Так. Макіяж на виїзд — від 5400 грн, макіяж + зачіска — від 7400 грн, ранній виїзд (6:00–8:00) — від 6500 грн. Трансфер оплачується окремо згідно локації.</p></details>
+      <details><summary>Чи можна подарувати навчання?</summary><p>Так, є подарункові сертифікати на індивідуальні уроки з макіяжу. Напиши в Direct — допоможемо обрати формат.</p></details>
+      <details><summary>Де знаходиться студія?</summary><p>У центрі Києва: вул. Бориса Грінченка, 4, біля Майдану Незалежності.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="alt" id="contacts">
+  <div class="wrap contact-grid">
+    <div class="c-box rv-in">
+      <span class="eyebrow">Контакти</span>
+      <h2>Чекаємо тебе <em>в студії</em></h2>
+      <ul class="c-info">
+        <li><span class="ic"><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg></span><div><b>вул. Бориса Грінченка, 4</b><span>Київ · Майдан Незалежності</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" style="color:var(--copper)"><use href="#i-ig"/></svg></span><div><b>Instagram студії</b><a href="https://www.instagram.com/jmmakeupstudio/" target="_blank" rel="noopener">@jmmakeupstudio</a></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" style="color:var(--copper)"><use href="#i-ig"/></svg></span><div><b>Юлія Микитчук</b><a href="https://www.instagram.com/jm___make.up/" target="_blank" rel="noopener">@jm___make.up</a> · <a href="https://www.instagram.com/juliamykytchuk/" target="_blank" rel="noopener">@juliamykytchuk</a></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 20.5s-8-4.6-8-10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 8 2.7c0 5.8-8 10.4-8 10.4z"/></svg></span><div><b>Відгуки</b><a href="https://www.instagram.com/jm__reviews/" target="_blank" rel="noopener">@jm__reviews</a></div></li>
+      </ul>
+      <div class="map"><iframe title="Карта: вул. Бориса Грінченка, 4, Київ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%D0%B2%D1%83%D0%BB.%20%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%B0%20%D0%93%D1%80%D1%96%D0%BD%D1%87%D0%B5%D0%BD%D0%BA%D0%B0%2C%204%2C%20%D0%9A%D0%B8%D1%97%D0%B2&z=16&output=embed"></iframe></div>
+    </div>
+
+    <div class="c-box rv-in">
+      <span class="eyebrow">Заявка</span>
+      <h2>Забронювати <em>місце</em></h2>
+      <p style="color:var(--text-2);font-weight:300">Заповни форму — ми підготуємо повідомлення, і ти надішлеш його нам у Direct одним натисканням.</p>
+      <form id="bookForm" novalidate>
+        <div class="f2">
+          <label>Ім’я<input name="name" required autocomplete="given-name" placeholder="Як до тебе звертатися?"></label>
+          <label>Телефон або Telegram<input name="phone" autocomplete="tel" placeholder="+380 … або @nick"></label>
+        </div>
+        <label>Послуга
+          <select name="course" id="courseSel" required>
+            <option value="">Обери послугу</option>
+            <optgroup label="Курси">
+              <option>«Макіяж для себе» — міні-група</option>
+              <option>«Макіяж для себе» — індивідуально</option>
+              <option>«Візажист PRO»</option>
+              <option>Підвищення кваліфікації</option>
+              <option>Подарунковий сертифікат</option>
+            </optgroup>
+            <optgroup label="Макіяж та зачіски">
+              <option>Макіяж у студії</option>
+              <option>Ранній запис (6:00–9:00)</option>
+              <option>Макіяж + зачіска</option>
+              <option>Макіяж на виїзд</option>
+              <option>Фото- / відеозйомка</option>
+            </optgroup>
+          </select>
+        </label>
+        <div>
+          <span class="flabel">Зручний час</span>
+          <div class="chips" style="margin-top:8px">
+            <input type="radio" name="time" id="t1" value="зранку"><label for="t1">Зранку</label>
+            <input type="radio" name="time" id="t2" value="вдень" checked><label for="t2">Вдень</label>
+            <input type="radio" name="time" id="t3" value="ввечері"><label for="t3">Ввечері</label>
+            <input type="radio" name="time" id="t4" value="будь-коли"><label for="t4">Будь-коли</label>
+          </div>
+        </div>
+        <label>Коментар<textarea name="msg" placeholder="Дата події, локація або що хочеш навчитися робити"></textarea></label>
+        <button class="btn btn-copper" type="submit"><svg><use href="#i-dm"/></svg>Надіслати в Direct</button>
+        <p class="form-hint">Текст заявки скопіюється автоматично — встав його в чат, що відкриється.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="#top" class="logo" aria-label="JM Make-up Studio"><svg viewBox="0 0 100 100"><use href="#jm-logo"/></svg></a>
+        <p style="margin-top:20px;max-width:340px;font-size:14.5px;font-weight:300">MAKE UP SCHOOL · KYIV. Студія макіяжу Юлії Микитчук: курси макіяжу, макіяж та зачіски у студії й на виїзд.</p>
+      </div>
+      <div>
+        <h4>Навігація</h4>
+        <ul><li><a href="#about">Про студію</a></li><li><a href="#courses">Курси</a></li><li><a href="#studio">Макіяж у студії</a></li><li><a href="#away">Сервіс на виїзд</a></li><li><a href="#reviews">Відгуки</a></li></ul>
+      </div>
+      <div>
+        <h4>Студія</h4>
+        <ul><li>вул. Бориса Грінченка, 4, Київ</li><li><a href="https://www.instagram.com/jmmakeupstudio/" target="_blank" rel="noopener">Instagram @jmmakeupstudio</a></li><li><a href="https://ig.me/m/jmmakeupstudio" target="_blank" rel="noopener">Написати в Direct</a></li></ul>
+      </div>
+    </div>
+    <div class="f-bottom"><span>© <span id="yr">2026</span> JM Make-up Studio · демо-версія сайту</span><a href="#top">Нагору ↑</a></div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://ig.me/m/jmmakeupstudio" target="_blank" rel="noopener" aria-label="Написати в Direct"><svg><use href="#i-dm"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Перегляд фото">
+  <button class="x" aria-label="Закрити">✕</button>
+  <button class="prev" aria-label="Попереднє">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="next" aria-label="Наступне">›</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const DM = 'https://ig.me/m/jmmakeupstudio';
+  $('#yr').textContent = new Date().getFullYear();
+
+  // header + fab on scroll
+  const header = $('header'), fab = $('#fab');
+  const onScroll = () => {
+    const y = window.scrollY;
+    header.classList.toggle('scrolled', y > 30);
+    fab.classList.toggle('show', y > 700);
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // mobile menu
+  const burger = $('.burger');
+  const setMenu = open => {
+    document.body.classList.toggle('menu-open', open);
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Закрити меню' : 'Меню');
+  };
+  burger.addEventListener('click', () => setMenu(!document.body.classList.contains('menu-open')));
+  $$('#menu a').forEach(a => a.addEventListener('click', () => { setMenu(false); a.blur(); }));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('menu-open')) setMenu(false); });
+  matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+
+  // reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .1, rootMargin: '0px 0px -40px 0px' });
+  $$('.rv-in').forEach(el => io.observe(el));
+
+  // course sub-navigation: highlight the course in view
+  const sub = $('#cSub'), subLinks = $$('a', sub), spyEls = $$('[data-spy]');
+  let spyLock = 0, spyId = null;
+  const setActive = id => {
+    if (id === spyId) return;
+    spyId = id;
+    const link = subLinks.find(l => l.hash === '#' + id);
+    subLinks.forEach(l => l.classList.toggle('active', l === link));
+    if (link) sub.scrollTo({ left: link.offsetLeft - 18, behavior: 'smooth' });
+  };
+  const updateSpy = () => {
+    if (Date.now() < spyLock) return;
+    const line = innerHeight * 0.4;
+    let cur = null;
+    // DOM order; side-by-side cards share a top, so the first one wins
+    for (const el of spyEls) {
+      const t = el.getBoundingClientRect().top;
+      if (t <= line && (!cur || t > cur.t + 1)) cur = { id: el.id, t };
+    }
+    setActive(cur ? cur.id : spyEls[0].id);
+  };
+  addEventListener('scroll', updateSpy, { passive: true }); updateSpy();
+  // a click on a course link highlights exactly that course
+  $$('a[href^="#c-"]').forEach(a => a.addEventListener('click', () => {
+    spyLock = Date.now() + 1200; setActive(a.hash.slice(1));
+  }));
+
+  // countdown to the day group (Kyiv winter time, UTC+2)
+  const start = new Date('2027-01-11T12:00:00+02:00');
+  const eveningEnd = new Date('2026-12-24T21:30:00+02:00');
+  const tick = () => {
+    const diff = start - new Date();
+    if (diff <= 0) {
+      $('#countdown').style.display = 'none';
+      $('#heroNote').textContent = 'Набір у нові міні-групи — пиши в Direct «ХОЧУ», щоб дізнатися дати.';
+      return;
+    }
+    $('[data-cd=d]').textContent = Math.floor(diff / 864e5);
+    $('[data-cd=h]').textContent = Math.floor(diff / 36e5) % 24;
+    $('[data-cd=m]').textContent = String(Math.floor(diff / 6e4) % 60).padStart(2, '0');
+  };
+  tick(); setInterval(tick, 30000);
+  if (new Date() > eveningEnd) $('#eveningPill').textContent = 'Завершено';
+
+  // buttons prefill the booking form
+  $$('[data-course]').forEach(b => b.addEventListener('click', () => {
+    $('#courseSel').value = b.dataset.course;
+  }));
+
+  // lightbox (gallery + review originals)
+  const lb = $('#lb'), lbImg = $('img', lb), lbCap = $('figcaption', lb);
+  let set = [], idx = 0, lastFocus;
+  const show = i => { idx = (i + set.length) % set.length; lbImg.src = set[idx].src; lbImg.alt = set[idx].cap; lbCap.textContent = set[idx].cap; };
+  const open = (items, i) => {
+    set = items; lastFocus = document.activeElement; show(i);
+    lb.classList.add('open'); document.body.style.overflow = 'hidden';
+    $('.prev', lb).style.display = $('.next', lb).style.display = items.length > 1 ? '' : 'none';
+    $('.x', lb).focus();
+  };
+  const close = () => { lb.classList.remove('open'); document.body.style.overflow = ''; lastFocus && lastFocus.focus(); };
+  const gItems = $$('.g-item').map(b => ({ src: $('img', b).getAttribute('src'), cap: b.dataset.cap }));
+  $$('.g-item').forEach((b, i) => b.addEventListener('click', () => open(gItems, i)));
+  const rItems = $$('.rv footer button').map(b => ({ src: b.dataset.src, cap: b.dataset.cap }));
+  $$('.rv footer button').forEach((b, i) => b.addEventListener('click', () => open(rItems, i)));
+  $('.x', lb).addEventListener('click', close);
+  $('.prev', lb).addEventListener('click', () => show(idx - 1));
+  $('.next', lb).addEventListener('click', () => show(idx + 1));
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(idx - 1);
+    if (e.key === 'ArrowRight') show(idx + 1);
+  });
+
+  // toast
+  const toast = $('#toast'); let tt;
+  const say = t => { toast.textContent = t; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), 5000); };
+
+  // booking form -> copy message, open Instagram Direct
+  $('#bookForm').addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = e.target, fd = new FormData(f);
+    const name = fd.get('name').trim(), course = fd.get('course');
+    if (!name) { f.name.focus(); say('Напиши, будь ласка, своє ім’я'); return; }
+    if (!course) { f.course.focus(); say('Обери послугу, яка тебе цікавить'); return; }
+    const lines = [
+      `Привіт! Мене звати ${name}. ХОЧУ записатися 💄`,
+      `Послуга: ${course}`,
+      `Зручний час: ${fd.get('time')}`,
+      fd.get('phone').trim() && `Контакт: ${fd.get('phone').trim()}`,
+      fd.get('msg').trim() && `Коментар: ${fd.get('msg').trim()}`
+    ].filter(Boolean).join('\n');
+    let copied = false;
+    try { await navigator.clipboard.writeText(lines); copied = true; } catch (_) {}
+    window.open(DM, '_blank', 'noopener');
+    say(copied ? 'Текст заявки скопійовано. Встав його в Direct і надішли.' : 'Відкриваємо Direct — напиши нам «ХОЧУ» та назву послуги.');
+  });
+})();
+</script>
+</body>
+</html>
